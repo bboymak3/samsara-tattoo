@@ -88,3 +88,4 @@ dev.log
 /.claude/*
 !/.claude/skills/
 !/.claude/skills/**/scripts/
+__pycache__/

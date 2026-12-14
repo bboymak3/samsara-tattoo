@@ -35,6 +35,8 @@ import { SiteNavbar } from "@/components/site-navbar";
 import { SiteFooter } from "@/components/site-footer";
 import { WhatsAppFloat } from "@/components/whatsapp-float";
 import { TrabajoCard } from "@/components/trabajo-card";
+import { GoogleReviews } from "@/components/google-reviews";
+import { GoogleIcon } from "@/components/google-icon";
 import { TRABAJOS } from "@/lib/trabajos";
 import { GALLERY_IMAGES_V2 } from "@/lib/gallery-images-v2";
 import { GALLERY_VIDEOS } from "@/lib/gallery-videos";
@@ -132,6 +134,20 @@ export default function Home() {
                   </Link>
                 </Button>
               </div>
+              <a
+                href={BUSINESS.googleProfileUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-5 inline-flex items-center gap-2 rounded-full border border-border bg-card/60 px-4 py-2 text-sm text-foreground backdrop-blur transition-colors hover:bg-card"
+              >
+                <GoogleIcon className="size-4" />
+                <span className="font-semibold">{BUSINESS.googleRating.value}</span>
+                <span className="text-yellow-400" aria-hidden="true">★★★★★</span>
+                <span className="text-muted-foreground">
+                  {BUSINESS.googleRating.count} opiniones
+                  <span className="hidden sm:inline"> en Google</span>
+                </span>
+              </a>
             </div>
             {/* Banner con efecto fuego en ojos del buho */}
             <div className="mt-10">
@@ -313,6 +329,9 @@ export default function Home() {
             </div>
           </div>
         </section>
+
+        {/* ─── OPINIONES DE GOOGLE ─── */}
+        <GoogleReviews />
 
         {/* ─── TRABAJOS REALIZADOS (6) ─── */}
         <section id="trabajos" className="border-b border-border bg-background py-20">

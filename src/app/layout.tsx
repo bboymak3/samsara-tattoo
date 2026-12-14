@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
 import { Toaster } from "@/components/ui/toaster";
+import { Analytics } from "@/components/analytics";
 import { BUSINESS } from "@/lib/business-data";
 
 const inter = Inter({
@@ -13,11 +14,11 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL(BUSINESS.url),
   title: {
-    default: "Samsara Tattoo Studio | Tatuajes en Santiago y Providencia - Wilfren Jiménez",
+    default: "Samsara Tattoo Studio | Estudio de tatuajes en Providencia",
     template: "%s | Samsara Tattoo Studio",
   },
   description:
-    "Samsara Tattoo Studio en Providencia, Santiago de Chile. Tatuajes realismo, línea fina, lettering, blackwork, microrealismo, geometría y aerografía a domicilio. 11 años de experiencia con Wilfren Jiménez, artista corporal y visual. Cotiza gratis por WhatsApp al +56945070308.",
+    "Estudio de tatuajes en Providencia, Santiago. Realismo, línea fina, lettering y blackwork con Wilfren Jiménez. Cotiza por WhatsApp.",
   keywords: [
     "tatuajes en Santiago",
     "tatuajes Providencia",
@@ -67,9 +68,9 @@ export const metadata: Metadata = {
     locale: "es_CL",
     url: BUSINESS.url,
     siteName: BUSINESS.name,
-    title: "Samsara Tattoo Studio | Tatuajes en Santiago y Providencia",
+    title: "Samsara Tattoo Studio | Estudio de tatuajes en Providencia",
     description:
-      "Estudio de tatuajes y galería de arte en Providencia, Santiago. Realismo, línea fina, lettering, blackwork y aerografía. 11 años de experiencia con Wilfren Jiménez.",
+      "Estudio de tatuajes en Providencia, Santiago. Realismo, línea fina, lettering y blackwork con Wilfren Jiménez. Cotiza por WhatsApp.",
     images: [
       {
         url: `${BUSINESS.url}/banner.jpg`,
@@ -91,7 +92,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Samsara Tattoo Studio | Tatuajes en Santiago y Providencia",
+    title: "Samsara Tattoo Studio | Estudio de tatuajes en Providencia",
     description:
       "Estudio de tatuajes y galería de arte en Providencia, Santiago. Wilfren Jiménez, 11 años de experiencia.",
     images: [`${BUSINESS.url}/banner.jpg`],
@@ -115,12 +116,14 @@ export const metadata: Metadata = {
     },
   },
   category: "tattoo",
+  appleWebApp: { capable: true, title: "Samsara Tattoo", statusBarStyle: "black-translucent" },
 };
 
 export const viewport: Viewport = {
   themeColor: "#09090b",
   width: "device-width",
   initialScale: 1,
+  viewportFit: "cover",
 };
 
 export default function RootLayout({
@@ -135,6 +138,7 @@ export default function RootLayout({
       >
         {children}
         <Toaster />
+        <Analytics />
       </body>
     </html>
   );

@@ -20,6 +20,7 @@ import {
 import { Menu, MessageCircle, MapPin, Brush, ChevronDown } from "lucide-react";
 import { BUSINESS, SERVICES, COMUNAS, buildWhatsAppUrl } from "@/lib/business-data";
 import { cn } from "@/lib/utils";
+import { GoogleIcon } from "@/components/google-icon";
 
 export function SiteNavbar() {
   const [open, setOpen] = React.useState(false);
@@ -37,7 +38,7 @@ export function SiteNavbar() {
   return (
     <header
       className={cn(
-        "sticky top-0 z-50 w-full border-b border-border/80 bg-background/90 backdrop-blur-md transition-shadow",
+        "sticky top-0 z-50 w-full border-b border-white/10 bg-background/70 pt-[env(safe-area-inset-top)] backdrop-blur-xl backdrop-saturate-150 transition-shadow",
         scrolled && "shadow-md shadow-black/40"
       )}
     >
@@ -191,6 +192,16 @@ export function SiteNavbar() {
 
         {/* WhatsApp button + mobile menu */}
         <div className="flex items-center gap-2">
+          <a
+            href={BUSINESS.googleProfileUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Ver el perfil de Google de Samsara Tattoo Studio"
+            title="Perfil de Google"
+            className="inline-flex size-11 items-center justify-center rounded-full bg-white transition-transform active:scale-95 hover:scale-105"
+          >
+            <GoogleIcon className="size-5" />
+          </a>
           <Button
             asChild
             size="sm"

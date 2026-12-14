@@ -129,8 +129,10 @@ export function BannerWithGlowEyes({
       <img
         src={BUSINESS.bannerUrl}
         alt="Samsara Tattoo Studio - Wilfren Jiménez - Tatuaje de buho con ojos dorados en Santiago de Chile"
-        className="w-full"
-        loading="lazy"
+        className="h-auto w-full"
+        width={1600}
+        height={791}
+        decoding="async"
       />
 
       {/* Overlay de glow dorado en los ojos del buho */}

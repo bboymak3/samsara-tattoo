@@ -24,6 +24,8 @@ export const BUSINESS = {
   mapsUrl: "https://maps.google.com/?q=Guardia+Vieja+181+Providencia+Santiago+Chile",
   logoUrl: "/images/samsara-tattoo-studio-logo-oficial.jpeg",
   bannerUrl: "/banner.jpg",
+  googleProfileUrl: "https://maps.app.goo.gl/Yy7qNC33FwA4f9rUA",
+  googleRating: { value: "5.0", count: 14 },
   faviconUrl: "/favicon.jpg",
   geo: {
     region: "CL-RM",

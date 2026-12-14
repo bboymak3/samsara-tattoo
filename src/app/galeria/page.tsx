@@ -6,6 +6,7 @@ import { SiteNavbar } from "@/components/site-navbar";
 import { SiteFooter } from "@/components/site-footer";
 import { WhatsAppFloat } from "@/components/whatsapp-float";
 import { ImageGallery } from "@/components/image-gallery";
+import { EstilosSeo } from "@/components/estilos-seo";
 import { GALLERY_IMAGES } from "@/lib/gallery-images";
 import { GALLERY_IMAGES_V2 } from "@/lib/gallery-images-v2";
 import { BUSINESS, buildWhatsAppUrl } from "@/lib/business-data";
@@ -14,12 +15,12 @@ import { Camera, MessageCircle, ArrowLeft, Video } from "lucide-react";
 export const metadata: Metadata = {
   title: "Galería de Tatuajes, Fotos y Videos en Santiago | Samsara",
   description:
-    "Galería con 83 fotos y 11 videos de tatuajes realizados por Wilfren Jiménez en Santiago de Chile. Realismo, línea fina, cover up, lettering, manga, micro realismo y aerografía. Mira los videos en acción.",
+    `Galería con ${GALLERY_IMAGES_V2.length} fotos y 11 videos de tatuajes realizados por Wilfren Jiménez en Santiago de Chile. Realismo, línea fina, cover up, lettering, manga, micro realismo y aerografía. Mira los videos en acción.`,
   alternates: { canonical: "/galeria" },
   openGraph: {
     title: "Galería de Tatuajes, Fotos y Videos en Santiago | Samsara",
     description:
-      "83 fotos y 11 videos de trabajos de tatuaje profesional en Santiago de Chile. Realismo, línea fina, cover up y más.",
+      `${GALLERY_IMAGES_V2.length} fotos y 11 videos de trabajos de tatuaje profesional en Santiago de Chile. Realismo, línea fina, cover up y más.`,
     type: "website",
     locale: "es_CL",
     images: [
@@ -124,7 +125,7 @@ export default function GaleriaPage() {
               </h2>
               <p className="mt-3 text-muted-foreground max-w-2xl mx-auto">
                 El tatuaje que tanto deseas: realismo, línea fina, lettering, cover up,
-                micro realismo y más. 83 trabajos realizados por Wilfren Jiménez en distintas
+                micro realismo y más. {GALLERY_IMAGES_V2.length} trabajos realizados por Wilfren Jiménez en distintas
                 comunas de Santiago de Chile.
               </p>
             </div>
@@ -149,6 +150,8 @@ export default function GaleriaPage() {
                 </a>
               ))}
             </div>
+
+            <EstilosSeo />
 
             <div className="mt-8 text-center">
               <Button asChild>

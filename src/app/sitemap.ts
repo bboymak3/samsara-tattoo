@@ -1,8 +1,9 @@
 // src/app/sitemap.ts
-// Sitemap XML dinamico: 6 estaticas + 12 servicios + 54 comunas = 72 URLs.
+// Sitemap XML dinamico: estaticas + servicios + comunas + trabajos realizados.
 
 import type { MetadataRoute } from "next";
 import { COMUNAS, SERVICES, BUSINESS } from "@/lib/business-data";
+import { TRABAJOS } from "@/lib/trabajos";
 
 export const dynamic = "force-static";
 
@@ -14,6 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BUSINESS.url}/sobre-mi`, lastModified: today, changeFrequency: "monthly", priority: 0.9 },
     { url: `${BUSINESS.url}/galeria`, lastModified: today, changeFrequency: "weekly", priority: 0.9 },
     { url: `${BUSINESS.url}/galeria-videos`, lastModified: today, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${BUSINESS.url}/trabajos`, lastModified: today, changeFrequency: "weekly", priority: 0.9 },
     { url: `${BUSINESS.url}/servicios`, lastModified: today, changeFrequency: "monthly", priority: 0.9 },
     { url: `${BUSINESS.url}/comunas`, lastModified: today, changeFrequency: "weekly", priority: 0.9 },
     { url: `${BUSINESS.url}/quienes-somos`, lastModified: today, changeFrequency: "monthly", priority: 0.7 },
@@ -37,5 +39,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
-  return [...staticPages, ...servicePages, ...comunaPages];
+  const trabajoPages: MetadataRoute.Sitemap = TRABAJOS.map((t) => ({
+    url: `${BUSINESS.url}/trabajos/${t.slug}`,
+    lastModified: t.date ? `${t.date}-01` : today,
+    changeFrequency: "monthly" as const,
+    priority: 0.8,
+  }));
+
+  return [...staticPages, ...servicePages, ...comunaPages, ...trabajoPages];
 }

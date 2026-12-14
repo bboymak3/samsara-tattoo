@@ -12,6 +12,8 @@ export interface GalleryImage {
 const BASE = "/images/samarasegundaGaleria";
 
 export const GALLERY_IMAGES_V2: GalleryImage[] = [
+  { src: "/images/trabajos/manga-completa-realismo-grises-barco-kraken-brazo-samsara-tattoo.webp", alt: "Manga completa en realismo en grises con barco en tormenta y kraken - Samsara Tattoo Studio", category: "tatuaje" },
+  { src: "/images/trabajos/manga-completa-realismo-grises-marinero-faro-brujula-samsara-tattoo.webp", alt: "Antebrazo en realismo en grises con marinero, faro y rosa de los vientos - Samsara Tattoo Studio", category: "tatuaje" },
   { src: `${BASE}/realismo-sombras-retratos-providencia-samsara-tattoo.jpeg`, alt: "Realismo sombras retratos en Providencia - Samsara Tattoo Studio", category: "tatuaje", comuna: "providencia" },
   { src: `${BASE}/samsara-tattoo-cover-arreglo-tinta-santiago.jpeg`, alt: "Cover y arreglo de tinta en Santiago - Samsara Tattoo", category: "tatuaje", comuna: "santiago" },
   { src: `${BASE}/linea-fina-minimalista-flores-lascondes-samsara-tattoo.jpeg`, alt: "Línea fina minimalista flores en Las Condes - Samsara Tattoo", category: "tatuaje", comuna: "las-condes" },
@@ -25,7 +27,7 @@ export const GALLERY_IMAGES_V2: GalleryImage[] = [
   { src: `${BASE}/estudio-tatuajes-antebrazo-realismo-santiago-samsara.jpeg`, alt: "Antebrazo realismo en Santiago - Samsara Tattoo Studio", category: "tatuaje", comuna: "santiago" },
   { src: `${BASE}/samsara-tattoo-studio-minimalista-trazos-delicado-lascondes.jpeg`, alt: "Minimalista trazos delicados en Las Condes - Samsara", category: "tatuaje", comuna: "las-condes" },
   { src: `${BASE}/cover-up-tatuajes-letras-nunoa-samsara.jpeg`, alt: "Cover up de letras en Ñuñoa - Samsara Tattoo", category: "tatuaje", comuna: "nunoa" },
-  { src: `${BASE}/tatuajes-hombres-leones-tigres-vitacura-samsara-tattoo.jpeg`, alt: "Leones y tigres en Vitacura - Samsara Tattoo Studio", category: "tatuaje", comuna: "vitacura" },
+  { src: `${BASE}/retrato-geisha-realismo-espalda-blanco-negro-samsara-tattoo.jpeg`, alt: "Retrato de geisha en realismo blanco y negro sobre espalda - Samsara Tattoo Studio", category: "tatuaje" },
   { src: `${BASE}/reparacion-cover-tapado-lareina-samsara-tattoo.jpeg`, alt: "Reparación cover tapado en La Reina - Samsara Tattoo", category: "tatuaje", comuna: "la-reina" },
   { src: `${BASE}/samsara-tattoo-realismo-sombras-retratos-lobarnechea.jpeg`, alt: "Realismo sombras retratos en Lo Barnechea - Samsara", category: "tatuaje", comuna: "lo-barnechea" },
   { src: `${BASE}/cover-arreglo-tinta-negra-macul-samsara-tattoo.jpeg`, alt: "Arreglo de tinta negra en Macul - Samsara Tattoo", category: "tatuaje", comuna: "macul" },
@@ -91,7 +93,7 @@ export const GALLERY_IMAGES_V2: GalleryImage[] = [
   { src: `${BASE}/tatuajes-hombres-cover-arreglo-vitacura-samsara-tattoo.jpeg`, alt: "Cover arreglo en Vitacura - Samsara Tattoo", category: "tatuaje", comuna: "vitacura" },
   { src: `${BASE}/linea-fina-minimalista-lareina-samsara-tattoo.jpeg`, alt: "Línea fina minimalista en La Reina - Samsara", category: "tatuaje", comuna: "la-reina" },
   { src: `${BASE}/samsara-tattoo-manga-completa-brazo-lobarnechea.jpeg`, alt: "Manga completa brazo en Lo Barnechea - Samsara", category: "tatuaje", comuna: "lo-barnechea" },
-  { src: `${BASE}/lettering-caligrafia-frases-diseno-macul-samsara-tattoo.jpeg`, alt: "Lettering caligrafía frases en Macul - Samsara", category: "tatuaje", comuna: "macul" },
+  { src: `${BASE}/manga-completa-realismo-grises-kraken-tentaculos-detalle-samsara-tattoo.jpeg`, alt: "Detalle de kraken con ojo y tentáculos en realismo en grises - Samsara Tattoo Studio", category: "tatuaje" },
   { src: `${BASE}/estudio-tatuajes-animales-fauna-sanmiguel-samsara.jpeg`, alt: "Animales fauna en San Miguel - Samsara Tattoo", category: "tatuaje", comuna: "san-miguel" },
   { src: `${BASE}/parejas-diseno-exclusivo-santiago-samsara-tattoo.jpeg`, alt: "Parejas diseño exclusivo en Santiago - Samsara", category: "tatuaje", comuna: "santiago" },
 ];

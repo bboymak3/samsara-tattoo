@@ -82,3 +82,8 @@ tests/
 # Z-AI SDK (sandbox only)
 z-ai-web-dev-sdk
 dev.log
+
+# skills del proyecto (se versionan)
+!/.claude/
+/.claude/*
+!/.claude/skills/

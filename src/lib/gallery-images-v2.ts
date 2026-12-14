@@ -10,6 +10,9 @@ export interface GalleryImage {
 }
 
 export const GALLERY_IMAGES_V2: GalleryImage[] = [
+  { src: "/images/trabajos/paisaje-playa-palmeras-atardecer-mar-realismo-pierna-samsara-tattoo.webp", alt: "Tatuaje de paisaje de playa con palmeras y atardecer en realismo sobre la pierna - Samsara Tattoo Studio", category: "tatuaje" },
+  { src: "/images/trabajos/palmeras-gaviotas-sol-reflejo-mar-realismo-pierna-vista-lateral-samsara-tattoo.webp", alt: "Palmeras, gaviotas y sol reflejado en el mar en realismo sobre la pierna - Samsara Tattoo Studio", category: "tatuaje" },
+  { src: "/images/trabajos/bote-palmeras-nubes-realismo-pierna-detalle-samsara-tattoo.webp", alt: "Bote con palmeras y nubes en realismo sobre la pierna, detalle - Samsara Tattoo Studio", category: "tatuaje" },
   { src: "/images/trabajos/elefante-mandala-puntillismo-realismo-pecho-hombro-samsara-tattoo.webp", alt: "Tatuaje de elefante en realismo con mandala en puntillismo sobre el pecho - Samsara Tattoo Studio", category: "tatuaje" },
   { src: "/images/trabajos/flor-de-la-vida-hexagonos-puntillismo-hombro-cuello-samsara-tattoo.webp", alt: "Flor de la vida y hexágonos en puntillismo sobre el hombro y el cuello - Samsara Tattoo Studio", category: "tatuaje" },
   { src: "/images/trabajos/flor-de-la-vida-hexagonos-puntillismo-clavicula-detalle-samsara-tattoo.webp", alt: "Detalle de flor de la vida y hexágonos en puntillismo sobre la clavícula - Samsara Tattoo Studio", category: "tatuaje" },

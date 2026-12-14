@@ -23,7 +23,7 @@ EXTS = {".jpg", ".jpeg", ".png", ".webp"}
 MAX_SIDE = 1600
 DUP_DISTANCE = 6          # distancia Hamming (de 64 bits) para considerar duplicada
 BRAND = "samsara-tattoo"
-MAX_WORDS = 9
+MAX_WORDS = 12
 
 
 def slugify(text: str) -> str:

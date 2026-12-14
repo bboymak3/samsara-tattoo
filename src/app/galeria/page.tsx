@@ -78,7 +78,7 @@ export default function GaleriaPage() {
             </h1>
             <p className="mt-4 max-w-2xl text-base text-muted-foreground md:text-lg">
               Explora nuestra galería con {GALLERY_IMAGES.length} fotos reales de
-              tatuajes realizados en distintas comunas de la Región Metropolitana.
+              tatuajes realizados en Santiago de Chile.
               Haz clic en cualquier foto para ampliarla.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
@@ -125,8 +125,7 @@ export default function GaleriaPage() {
               </h2>
               <p className="mt-3 text-muted-foreground max-w-2xl mx-auto">
                 El tatuaje que tanto deseas: realismo, línea fina, lettering, cover up,
-                micro realismo y más. {GALLERY_IMAGES_V2.length} trabajos realizados por Wilfren Jiménez en distintas
-                comunas de Santiago de Chile.
+                micro realismo y más. {GALLERY_IMAGES_V2.length} trabajos realizados por Wilfren Jiménez en Santiago de Chile.
               </p>
             </div>
 

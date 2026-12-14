@@ -10,6 +10,9 @@ export interface GalleryImage {
 }
 
 export const GALLERY_IMAGES_V2: GalleryImage[] = [
+  { src: "/images/trabajos/elefante-mandala-puntillismo-realismo-pecho-hombro-samsara-tattoo.webp", alt: "Tatuaje de elefante en realismo con mandala en puntillismo sobre el pecho - Samsara Tattoo Studio", category: "tatuaje" },
+  { src: "/images/trabajos/flor-de-la-vida-hexagonos-puntillismo-hombro-cuello-samsara-tattoo.webp", alt: "Flor de la vida y hexágonos en puntillismo sobre el hombro y el cuello - Samsara Tattoo Studio", category: "tatuaje" },
+  { src: "/images/trabajos/flor-de-la-vida-hexagonos-puntillismo-clavicula-detalle-samsara-tattoo.webp", alt: "Detalle de flor de la vida y hexágonos en puntillismo sobre la clavícula - Samsara Tattoo Studio", category: "tatuaje" },
   { src: "/images/trabajos/manga-completa-realismo-grises-barco-kraken-brazo-samsara-tattoo.webp", alt: "Manga completa en realismo en grises con barco en tormenta y kraken - Samsara Tattoo Studio", category: "tatuaje" },
   { src: "/images/trabajos/manga-completa-realismo-grises-marinero-faro-brujula-samsara-tattoo.webp", alt: "Antebrazo en realismo en grises con marinero, faro y rosa de los vientos - Samsara Tattoo Studio", category: "tatuaje" },
   { src: "/images/samarasegundaGaleria/orquidea-ojo-rostro-mujer-colibri-cascada-realismo-color-samsara-tattoo.jpeg", alt: "Orquídea con ojo, rostro de mujer, colibrí y cascada en realismo a color - Samsara Tattoo Studio", category: "tatuaje" },

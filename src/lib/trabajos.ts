@@ -20,6 +20,7 @@ export interface Trabajo {
   zone?: string;
   size?: string;
   sessions?: string;
+  duration?: string;
   comuna?: string; // solo si es real
   date?: string; // YYYY-MM
   poc?: boolean;

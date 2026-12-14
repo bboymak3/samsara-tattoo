@@ -110,6 +110,7 @@ export default async function TrabajoPage({
     ["Zona", t.zone],
     ["Tamaño", t.size],
     ["Sesiones", t.sessions],
+    ["Duración", t.duration],
     ["Comuna", t.comuna],
   ].filter(([, v]) => v) as [string, string][];
 

@@ -148,6 +148,8 @@ def cmd_publish(a):
         alt = ent["alt"]
         imgs.append({"src": src, "alt": alt, "width": w, "height": h})
         com = f', comuna: {json.dumps(ent["comuna"])}' if ent.get("comuna") else ""
+        if ent.get("gallery") is False:   # foto de proceso/antes: solo en la landing
+            continue
         gal_lines.append(f'  {{ src: {json.dumps(src)}, alt: {json.dumps(alt, ensure_ascii=False)}, category: "tatuaje"{com} }},')
         print(f"OK   {src} ({w}x{h}, {out.stat().st_size // 1024} KB)")
     # galería: las nuevas van primero (el index muestra las 12 más recientes)

@@ -41,7 +41,7 @@ El objetivo es SEO: que Google indexe cada tipo de trabajo y el estudio aparezca
   "metaTitle": "… | Samsara Santiago",// opcional, ≤ 60 caracteres
   "style": "Realismo en grises",
   "serviceSlug": "tatuaje-realismo", // ver SERVICES en src/lib/business-data.ts
-  "zone": "Brazo completo", "size": "…", "sessions": "7 sesiones", // opcionales
+  "zone": "Brazo completo", "size": "…", "sessions": "7 sesiones", "duration": "20 horas en total", // opcionales
   "comuna": "…",                     // solo si es real
   "date": "2026-12",
   "keywords": ["tatuaje manga completa", "…"],
@@ -55,6 +55,7 @@ El objetivo es SEO: que Google indexe cada tipo de trabajo y el estudio aparezca
 ```
 
 La primera imagen es la portada del trabajo (usar la mejor vista general).
+Fotos de proceso o "antes" que no deben ir a la galería: agregar `"gallery": false` a esa imagen (queda solo en la landing).
 
 ## Otros comandos
 

@@ -10,6 +10,9 @@ export interface GalleryImage {
 }
 
 export const GALLERY_IMAGES_V2: GalleryImage[] = [
+  { src: "/images/trabajos/manga-realismo-familia-brujula-nino-balon-paloma-reloj-vista-completa-samsara-tattoo.webp", alt: "Manga completa en realismo con brújula, niño con balón, paloma y reloj de bolsillo - Samsara Tattoo Studio", category: "tatuaje" },
+  { src: "/images/trabajos/tatuaje-realismo-paloma-reloj-bolsillo-rosa-antebrazo-numeros-romanos-samsara-tattoo.webp", alt: "Tatuaje realista de paloma, reloj de bolsillo y rosa en el antebrazo - Samsara Tattoo Studio", category: "tatuaje" },
+  { src: "/images/trabajos/tatuaje-realismo-brujula-hombro-nino-balon-edificios-detalle-samsara-tattoo.webp", alt: "Detalle de brújula en el hombro y niño con balón frente a edificios, tatuaje realista - Samsara Tattoo Studio", category: "tatuaje" },
   { src: "/images/trabajos/minimalista-linea-fina-estrellas-luna-puntos-antebrazo-samsara-tattoo.webp", alt: "Tatuaje minimalista en línea fina con estrellas, luna y puntos sobre el antebrazo - Samsara Tattoo Studio", category: "tatuaje" },
   { src: "/images/trabajos/fine-line-estrellas-luna-antebrazo-vista-completa-samsara-tattoo.webp", alt: "Tatuaje fine line de estrellas y luna en el antebrazo, vista completa - Samsara Tattoo Studio", category: "tatuaje" },
   { src: "/images/trabajos/minimalista-linea-fina-estrellas-luna-primer-plano-samsara-tattoo.webp", alt: "Tatuaje minimalista de estrellas y luna en línea fina, primer plano - Samsara Tattoo Studio", category: "tatuaje" },
